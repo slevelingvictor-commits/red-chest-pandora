@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Red Chest – Pandora Loot</title>
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+    button {
+      font-size: 20px;
+      padding: 15px 30px;
+      cursor: pointer;
+    }
+    .loot {
+      margin-top: 30px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🔴 RED CHEST</h1>
+<button onclick="abrirBau()">ABRIR BAÚ</button>
+
+<div class="loot" id="loot"></div>
+
+<script src="loot.js"></script>
+</body>
+</html>
